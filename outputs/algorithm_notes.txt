@@ -1,0 +1,6 @@
+Complexity summary (n = number of parcels, W = vehicle capacity, V = graph vertices, E = graph edges):
+- Sorting: O(n log n) time.
+- 0/1 Knapsack DP: O(nW) time and O(nW) table space in this implementation.
+- Dijkstra with a binary heap: O((V + E) log V) time (approximate standard bound).
+- Nearest Neighbour TSP: O(V^2) time for the simple candidate scans.
+Measured runtimes are machine-dependent and are recorded in runtime.csv.

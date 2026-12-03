@@ -1,0 +1,107 @@
+{
+  "depot": "Warehouse",
+  "parcels": [
+    {
+      "id": "P101",
+      "destination": "A",
+      "priority": 5,
+      "deadline": 1,
+      "weight": 6,
+      "value": 40
+    },
+    {
+      "id": "P102",
+      "destination": "B",
+      "priority": 4,
+      "deadline": 2,
+      "weight": 5,
+      "value": 35
+    },
+    {
+      "id": "P103",
+      "destination": "C",
+      "priority": 3,
+      "deadline": 3,
+      "weight": 8,
+      "value": 50
+    },
+    {
+      "id": "P104",
+      "destination": "D",
+      "priority": 5,
+      "deadline": 2,
+      "weight": 4,
+      "value": 30
+    },
+    {
+      "id": "P105",
+      "destination": "E",
+      "priority": 2,
+      "deadline": 4,
+      "weight": 7,
+      "value": 25
+    },
+    {
+      "id": "P106",
+      "destination": "F",
+      "priority": 4,
+      "deadline": 1,
+      "weight": 3,
+      "value": 28
+    }
+  ],
+  "graph": {
+    "Warehouse": {
+      "A": 4,
+      "B": 6,
+      "C": 9,
+      "D": 5,
+      "E": 10,
+      "F": 7
+    },
+    "A": {
+      "Warehouse": 4,
+      "B": 2,
+      "C": 5,
+      "D": 4,
+      "F": 6
+    },
+    "B": {
+      "Warehouse": 6,
+      "A": 2,
+      "C": 3,
+      "D": 5,
+      "E": 4
+    },
+    "C": {
+      "Warehouse": 9,
+      "A": 5,
+      "B": 3,
+      "D": 2,
+      "E": 3,
+      "F": 5
+    },
+    "D": {
+      "Warehouse": 5,
+      "A": 4,
+      "B": 5,
+      "C": 2,
+      "E": 6,
+      "F": 3
+    },
+    "E": {
+      "Warehouse": 10,
+      "B": 4,
+      "C": 3,
+      "D": 6,
+      "F": 4
+    },
+    "F": {
+      "Warehouse": 7,
+      "A": 6,
+      "C": 5,
+      "D": 3,
+      "E": 4
+    }
+  }
+}

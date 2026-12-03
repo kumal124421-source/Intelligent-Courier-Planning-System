@@ -1,0 +1,48 @@
+====================================================================
+          INTELLIGENT COURIER PLANNING SYSTEM
+====================================================================
+Depot: Warehouse | Vehicle capacity: 18 kg
+
+PHASE 1 & 2: PRIORITY SORTING AND PACKAGE SELECTION
+--------------------------------------------------------------------
+ID     Destination    Priority  Weight    Value   
+P101   A              5         6         40      
+P104   D              5         4         30      
+P106   F              4         3         28      
+P102   B              4         5         35      
+P103   C              3         8         50      
+P105   E              2         7         25      
+
+Selected packages (0/1 Knapsack DP):
+  P101 -> A | 6 kg | value 40
+  P104 -> D | 4 kg | value 30
+  P106 -> F | 3 kg | value 28
+  P102 -> B | 5 kg | value 35
+Total selected weight: 18 kg / 18 kg
+Maximum total value: 133
+
+PHASE 3: SHORTEST PATH AND DELIVERY ROUTE
+--------------------------------------------------------------------
+Shortest distances from depot:
+  Warehouse: 0 km
+  A: 4 km
+  B: 6 km
+  C: 7 km
+  D: 5 km
+  E: 10 km
+  F: 7 km
+Approximate delivery tour: Warehouse -> A -> B -> D -> F -> Warehouse
+Expanded road path: Warehouse -> A -> B -> D -> F -> Warehouse
+Approximate total route distance: 21 km
+
+PHASE 4: ALGORITHM RUNTIME
+--------------------------------------------------------------------
+Sorting                  : 0.005663 ms
+Knapsack Dp              : 0.024334 ms
+Dijkstra                 : 0.030060 ms
+Tsp Approximation        : 0.013436 ms
+
+PHASE 5: RESULT
+--------------------------------------------------------------------
+Planning completed successfully. Detailed results saved in outputs/results.json
+====================================================================

@@ -1,0 +1,5 @@
+Algorithm,Runtime (milliseconds)
+sorting,0.004200
+knapsack_dp,0.029200
+dijkstra,0.246600
+tsp_approximation,0.014800
